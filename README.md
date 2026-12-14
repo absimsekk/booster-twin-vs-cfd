@@ -18,12 +18,12 @@ difference is what the 3-D model resolves. The machine is the LOGOS-YB690 booste
 - **Digital twin.** Each cylinder and the interstage volume is one well-mixed zone with real-gas
   (Peng-Robinson) mass and energy balances, spring-mass-damper ball check valves and a wall heat-loss
   coefficient. Ten crank cycles solve in seconds on a laptop, so it also runs in reverse as an
-  inverse-design tool. It is the physics core of the [LOGOS-YB690 Booster](https://github.com/astralisxx/logos-yb690-booster)
+  inverse-design tool. It is the physics core of the [LOGOS-YB690 Booster](https://github.com/absimsekk/logos-yb690-booster)
   desktop simulator.
 - **CFD.** Transient 3-D OpenFOAM simulation with both cylinders and their moving pistons, the four
   check-valve bodies and the interstage pipe in one domain. Real-gas nitrogen with dense-gas transport
   properties; valve dynamics and wall heat transfer act as boundary conditions. Details in
-  [Reciprocating compressor CFD](https://github.com/astralisxx/reciprocating-compressor-cfd).
+  [Reciprocating compressor CFD](https://github.com/absimsekk/reciprocating-compressor-cfd).
 - **One configuration.** For this comparison the twin is run with the CFD's valve law, port and
   valve-body volumes and wall heat-transfer inputs, and the CFD starts from the twin's state.
 
@@ -62,10 +62,10 @@ The three slides as one video (1080p, 38 s): [media/twin-vs-cfd-slides-1080p.mp4
 
 ## Related work
 
-[Reciprocating compressor CFD](https://github.com/astralisxx/reciprocating-compressor-cfd) (the CFD on its own),
-[LOGOS-YB690 Booster](https://github.com/astralisxx/logos-yb690-booster) (the digital twin as a desktop simulator),
-[High-pressure check valves](https://github.com/astralisxx/check-valve-cfd) and
-[Compressor heat transfer](https://github.com/astralisxx/compressor-heat-transfer) (the valve and wall heat-transfer inputs).
+[Reciprocating compressor CFD](https://github.com/absimsekk/reciprocating-compressor-cfd) (the CFD on its own),
+[LOGOS-YB690 Booster](https://github.com/absimsekk/logos-yb690-booster) (the digital twin as a desktop simulator),
+[High-pressure check valves](https://github.com/absimsekk/check-valve-cfd) and
+[Compressor heat transfer](https://github.com/absimsekk/compressor-heat-transfer) (the valve and wall heat-transfer inputs).
 
 ## Source and copyright
 
